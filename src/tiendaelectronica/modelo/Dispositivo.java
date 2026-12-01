@@ -36,7 +36,7 @@ public class Dispositivo {
             estado = false;
             return "Se ha apagado el dispositivo";
         }
-        return  "El Dispositivo no estaba prendido";
+        return  "El Dispositivo ya estaba apagado";
     }
 
     public String mostrarInformacion(){
